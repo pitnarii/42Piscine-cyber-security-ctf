@@ -4,7 +4,7 @@
 
 This exercise focuses on modifying file permissions and running a shell script with command-line arguments. Specifically, it covers making `message.sh` (from `ex00`) executable and passing an argument to alter its behavior.
 
-## How this exercise was solved and toold/commands that were used
+## How the exercise was solved
 
 The commands used in this exercise are:
 - `cd` — change directory

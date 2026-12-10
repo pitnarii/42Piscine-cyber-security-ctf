@@ -1,0 +1,43 @@
+# OS junk
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Editor
+.vscode/*
+!.vscode/settings.json
+!.vscode/mcp.json
+*.swp
+*~
+
+# Secrets / credentials (never commit these)
+.env
+.env.*
+*.key
+*.pem
+id_rsa*
+secrets*
+credentials*
+
+# AppMap output (your mcp.json points at these)
+tmp/
+appmap/
+*.appmap.json
+
+# CTF working files: downloaded challenge binaries, dumps, scratch
+challenges/
+downloads/
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.pcap
+*.pcapng
+*.core
+core
+
+# Python / tools
+__pycache__/
+*.pyc
+.venv/
+venv/

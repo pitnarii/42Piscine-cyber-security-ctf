@@ -32,7 +32,8 @@ by this suspicious user?
 The goal was to identify the social media profile associated with the suspicious user.
 The username `ihatetretis42` appeared in the network traffic captured for this exercise.
 I searched for this username using [IDCrawl](https://www.idcrawl.com/) and found one
-Twitter account and one GitHub account.
+Twitter (or X) account and one GitHub account.
 
-The Twitter profile link is: https://twitter.com/ihatetetris42
+The Twitter (X) profile link is: https://twitter.com/ihatetetris42
 
+![alt text](image-1.png)

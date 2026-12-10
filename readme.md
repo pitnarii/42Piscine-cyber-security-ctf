@@ -1,5 +1,5 @@
 # 42 Bangkok — Cybersecurity Discovery Piscine
-
+*Work in progress — currently documenting my solutions and notes on GitHub.*
 ## Overview
 
 This repository contains my solutions, write-ups, and notes for the **42 Bangkok Cybersecurity Discovery Piscine**, covering foundational concepts and hands-on challenges across core areas of cybersecurity.
